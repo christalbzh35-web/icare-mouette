@@ -1,0 +1,1 @@
+Nouveau nom et nouvelle icône. Onglets Caméra, Galerie et Réglages, galerie avec miniatures des photos et vidéos, panneau de réglages d'image (résolution, taille de photo, largeur de plan, correction fish-eye), enregistrement dans Images/Mouette et Films/Mouette avec progression, invitation à se reconnecter, aperçu relancé après un changement de réglage.

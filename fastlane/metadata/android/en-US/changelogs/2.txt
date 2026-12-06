@@ -1,0 +1,1 @@
+New name and icon. New tabs (Camera, Gallery, Settings), gallery with photo and video thumbnails, image settings panel (resolution, photo size, field of view, lens correction), saves to Pictures/Mouette and Movies/Mouette with progress, automatic reconnection prompt, preview restarts after a setting change.

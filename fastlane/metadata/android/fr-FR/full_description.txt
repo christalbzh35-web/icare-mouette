@@ -1,0 +1,13 @@
+Mouette est une télécommande non officielle pour les caméras d'action YI Action et YI 4K. Connectez votre téléphone au WiFi de la caméra : aperçu en direct, photo et vidéo à distance, et galerie avec miniatures de la carte mémoire.
+
+Fonctions :
+• Aperçu en direct, plein écran en mode paysage
+• Photo et vidéo à distance, avec chronomètre
+• Réglages d'image : résolution vidéo, taille de photo, largeur de plan (large / moyen / étroit selon la caméra), correction fish-eye quand elle est disponible
+• Galerie avec miniatures des photos et vidéos, visionneuse plein écran, lecture des vidéos, enregistrement dans le téléphone
+• Batterie et carte SD, mise à l'heure automatique de la caméra
+• Thème clair ou sombre selon le téléphone
+
+Sans compte, sans publicité, sans traceur : l'application ne communique qu'avec la caméra, sur son propre réseau WiFi.
+
+Testée avec la YI Action Camera (modèle d'origine) et la YI 4K Action Camera. Non affiliée à YI Technology ; « YI » est une marque de son propriétaire.

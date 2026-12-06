@@ -1,0 +1,13 @@
+Mouette is an unofficial remote control for YI Action and YI 4K action cameras. Connect your phone to the camera's Wi-Fi and get a live view, take photos and record videos from a distance, and browse the camera's memory card with thumbnails.
+
+Features:
+• Live preview, full-screen in landscape
+• Remote photo and video, with recording timer
+• Image settings: video resolution, photo size, field of view (wide / medium / narrow when the camera allows it), lens-distortion correction when available
+• Gallery with photo and video thumbnails, full-screen viewer, video playback, save to your phone
+• Battery and SD card status, automatic camera clock sync
+• Light and dark theme following your phone
+
+No account, no ads, no tracking: the app only talks to the camera over its own Wi-Fi network.
+
+Tested with the YI Action Camera (original) and the YI 4K Action Camera. Not affiliated with YI Technology; "YI" is a trademark of its owner.

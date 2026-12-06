@@ -1,0 +1,2 @@
+Mouette - télécommande non officielle pour caméras Yi (Yi Action, Yi 4K)
+Voir README.md pour l'utilisation, l'installation et la compilation.
